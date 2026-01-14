@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "new-words-everyday",
+    "name": "New Words Everyday",
     "slug": "new-words-everyday",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,18 +13,25 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ercode.newwordseveryday"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "package": "com.ercode.newwordseveryday",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-build-properties",
+      "./plugins/withWidgetAndroid",
+      "./plugins/withWidgetIos"
+    ]
   }
 }
